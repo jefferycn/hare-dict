@@ -568,3 +568,22 @@ Oscar	oscar	100
 报销	baoxiao	100
 自付额	zifue	100
 免赔额	mianpeie	100
+# 学习记录提取
+暴伤	baoshang	100
+二命	erming	100
+定轨	dinggui	100
+教官套	jiaoguantao	100
+幻灭套	huanmietao	100
+星扩散队	xingkuosandui	100
+灰姑娘启示	huiguniangqishi	100
+罗梅利亚战记	luomeiliyazhanji	100
+喀耳刻	kaerke	100
+黄毛鸡	huangmaoji	100
+齿排	chipai	100
+网关抓包	wangguanzhuabao	100
+地标建筑	dibiaojianzhu	100
+馨西亚	xinxiya	100
+圣遗物	shengyiwu	100
+冰神	bingshen	100
+达妮卡	danika	100
+奥黛塔	aodaita	100
